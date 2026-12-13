@@ -4,13 +4,18 @@ Application IPTV pour **Android TV, Google TV, box Android, téléphones et tabl
 
 ## ⬇️ Télécharger
 
-**[Télécharger LBC Player 2.3 (APK)](https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk)**
+**[Télécharger LBC Player 2.4 (APK)](https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk)**
 
 Lien direct (le téléchargement démarre tout de suite, toujours la dernière version) :
 
 ```
 https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk
 ```
+
+## Mises à jour
+
+À partir de la 2.4, l'application se met à jour toute seule : à l'actualisation des playlists (ou avec « Rechercher une mise à jour » dans le menu profil), elle propose la nouvelle version et l'installe en un clic.
+Depuis la 2.3 ou avant, installez la 2.4 une fois avec le lien ci-dessus.
 
 ## Installation
 
@@ -20,11 +25,24 @@ https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk
 
 ## Vérifier le fichier
 
-- Version : 2.3 (code 90)
-- SHA-256 de l'APK : `d27a270a977c89ee82927032a6b4b88517414cde051228ef5e0742d383a48463`
+- Version : 2.4 (code 91)
+- SHA-256 de l'APK : `4663069c5a8552f6e4f04725aa1d36285e3027d18418607f354b9a114f80469b`
 - Certificat de signature (SHA-256) : `17421264620104d968d6430f2af6d49748f688261467770edfe0aa4f62e865ee`
 
 ## Historique des versions
+
+### Nouveautés 2.4 — Mises à jour automatiques
+
+- À l'actualisation des playlists, l'application vérifie s'il existe une nouvelle version sur GitHub (dépôt LBC-Player-APK).
+  - Une seule petite requête, jamais vers le serveur IPTV.
+  - Au plus toutes les 12 h, ou toutes les 10 min quand on appuie sur Actualiser.
+- Fenêtre en verre « Mise à jour disponible » avec les nouveautés, puis **Mettre à jour** ou **Plus tard** (redemandé au bout de 24 h).
+- Téléchargement avec barre de progression et bouton Annuler.
+  - Le fichier est vérifié (taille, empreinte SHA-256, nom et version de l'application) avant l'installation.
+- **Installer** ouvre la confirmation d'Android. Les profils, playlists et réglages sont conservés.
+  - La première fois, Android demande d'autoriser LBC Player à installer des applications ; l'application ouvre directement ce réglage.
+- En cas de souci (pas d'internet, fichier abîmé), un message simple et **Réessayer** : l'application ne plante jamais.
+- Menu profil : nouveau bouton **Rechercher une mise à jour** (version installée affichée à droite) pour vérifier tout de suite.
 
 ### Nouveautés 2.3 — Nouveaux avatars enfants
 

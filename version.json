@@ -1,0 +1,8 @@
+{
+ "versionCode": 91,
+ "versionName": "2.4",
+ "notes": "- Mises à jour automatiques de l'application\n- Bouton « Rechercher une mise à jour » dans le menu profil\n- Téléchargement vérifié avant l'installation\n- Profils, playlists et réglages conservés",
+ "size": 42518207,
+ "sha256": "4663069c5a8552f6e4f04725aa1d36285e3027d18418607f354b9a114f80469b",
+ "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk"
+}
