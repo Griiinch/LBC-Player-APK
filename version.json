@@ -1,8 +1,8 @@
 {
- "versionCode": 93,
- "versionName": "2.4.2",
- "notes": "- Correction : certains films s'affichaient à l'envers\n- L'image est remise à l'endroit automatiquement",
- "size": 42518471,
- "sha256": "325083737764565dcaf3ea617d5513db386a16668d2ccfd5f8dbdc7b84955b3b",
+ "versionCode": 94,
+ "versionName": "2.4.3",
+ "notes": "- Correction : sur certaines TV, l'image se retournait pendant la lecture\n- Aperçu de l'avance rapide simplifié pour les flux",
+ "size": 42517980,
+ "sha256": "c136c855116f6aeed75ae2f6e10f48273410f526d92e944d0cbd58f885db6e48",
  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk"
 }
