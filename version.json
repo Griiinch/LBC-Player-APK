@@ -1,8 +1,8 @@
 {
- "versionCode": 94,
- "versionName": "2.4.3",
- "notes": "- Correction : sur certaines TV, l'image se retournait pendant la lecture\n- Aperçu de l'avance rapide simplifié pour les flux",
- "size": 42517980,
- "sha256": "c136c855116f6aeed75ae2f6e10f48273410f526d92e944d0cbd58f885db6e48",
+ "versionCode": 95,
+ "versionName": "2.4.4",
+ "notes": "- Correction : image retournée sur certaines TV et box\n- Les TV restent en paysage fixe, comme avant la 2.0",
+ "size": 42518141,
+ "sha256": "2349b83f5a1720af9ba55f94c90ab020ca31493ca5652e9633a0e6135c3b9851",
  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk"
 }

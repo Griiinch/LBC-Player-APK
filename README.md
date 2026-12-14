@@ -4,7 +4,7 @@ Application IPTV pour **Android TV, Google TV, box Android, téléphones et tabl
 
 ## ⬇️ Télécharger
 
-**[Télécharger LBC Player 2.4.3 (APK)](https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk)**
+**[Télécharger LBC Player 2.4.4 (APK)](https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk)**
 
 Lien direct (le téléchargement démarre tout de suite, toujours la dernière version) :
 
@@ -25,11 +25,15 @@ Depuis la 2.3 ou avant, installez la 2.4 une fois avec le lien ci-dessus.
 
 ## Vérifier le fichier
 
-- Version : 2.4.3 (code 94)
-- SHA-256 de l'APK : `c136c855116f6aeed75ae2f6e10f48273410f526d92e944d0cbd58f885db6e48`
+- Version : 2.4.4 (code 95)
+- SHA-256 de l'APK : `2349b83f5a1720af9ba55f94c90ab020ca31493ca5652e9633a0e6135c3b9851`
 - Certificat de signature (SHA-256) : `17421264620104d968d6430f2af6d49748f688261467770edfe0aa4f62e865ee`
 
 ## Historique des versions
+
+### Nouveautés 2.4.4 — Orientation fixe sur TV
+
+- Correction de l'image retournée sur certaines TV et box : elles restent en paysage fixe, comme avant la 2.0. Les téléphones tournent toujours avec l'appareil.
 
 ### Nouveautés 2.4.3 — Correction de l'image retournée
 
