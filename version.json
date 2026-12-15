@@ -1,8 +1,8 @@
 {
- "versionCode": 99,
- "versionName": "2.4.8",
- "notes": "- « Retournée » : vidéo envoyée directement à l'écran, comme VLC\n- Image nette et à l'endroit sur les box concernées (Bbox)\n- Rien ne change avec « Normale »",
- "size": 42518597,
- "sha256": "58094f2c5be74b26d48ebfb7261c4c74c9efe7a5a1361387d40ee9d8e4e89250",
+ "versionCode": 100,
+ "versionName": "2.4.9",
+ "notes": "- Plus de boutons retour à l'écran : la touche Retour suffit\n- Menu TV : la catégorie par défaut ou épinglée reste sélectionnée\n- Le focus arrive directement sur les chaînes\n- Code allégé et plus de tests",
+ "size": 42517755,
+ "sha256": "b0cdf0d94a023dd83c554d4bd865f0efe5e0204c2a7a96637c6e6c0e8f4853d2",
  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk"
 }

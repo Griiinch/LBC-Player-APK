@@ -4,7 +4,7 @@ Application IPTV pour **Android TV, Google TV, box Android, téléphones et tabl
 
 ## ⬇️ Télécharger
 
-**[Télécharger LBC Player 2.4.8 (APK)](https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk)**
+**[Télécharger LBC Player 2.4.9 (APK)](https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk)**
 
 Lien direct (le téléchargement démarre tout de suite, toujours la dernière version) :
 
@@ -25,11 +25,16 @@ Depuis la 2.3 ou avant, installez la 2.4 une fois avec le lien ci-dessus.
 
 ## Vérifier le fichier
 
-- Version : 2.4.8 (code 99)
-- SHA-256 de l'APK : `58094f2c5be74b26d48ebfb7261c4c74c9efe7a5a1361387d40ee9d8e4e89250`
+- Version : 2.4.9 (code 100)
+- SHA-256 de l'APK : `b0cdf0d94a023dd83c554d4bd865f0efe5e0204c2a7a96637c6e6c0e8f4853d2`
 - Certificat de signature (SHA-256) : `17421264620104d968d6430f2af6d49748f688261467770edfe0aa4f62e865ee`
 
 ## Historique des versions
+
+### Nouveautés 2.4.9 — Plus de boutons retour, menu TV sur la catégorie épinglée
+- Tous les boutons retour à l'écran sont retirés : la touche Retour de la télécommande suffit.
+- Menu TV : la catégorie par défaut ou épinglée reste sélectionnée et visible, même tout en bas d'une longue liste.
+- Le focus arrive directement sur les chaînes.
 
 ### Nouveautés 2.4.8 — « Retournée » passe par l'affichage direct
 
