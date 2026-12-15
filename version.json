@@ -1,8 +1,8 @@
 {
- "versionCode": 95,
- "versionName": "2.4.4",
- "notes": "- Correction : image retournée sur certaines TV et box\n- Les TV restent en paysage fixe, comme avant la 2.0",
- "size": 42518141,
- "sha256": "2349b83f5a1720af9ba55f94c90ab020ca31493ca5652e9633a0e6135c3b9851",
+ "versionCode": 96,
+ "versionName": "2.4.5",
+ "notes": "- Lecteur, Format d'image : option « Retourner l'image »\n- Pour les box qui affichent la vidéo à l'envers (Bbox)\n- Réglage gardé sur l'appareil",
+ "size": 42518516,
+ "sha256": "af558002feaf29d6ba1dbc8033883ce30b9e3d5dfb26c7fa40756dceba7ab6aa",
  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk"
 }
