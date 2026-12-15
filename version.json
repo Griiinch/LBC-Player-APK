@@ -1,8 +1,8 @@
 {
- "versionCode": 98,
- "versionName": "2.4.7",
- "notes": "- Bbox : vidéo envoyée directement à l'écran\n- Image plus nette et à l'endroit, sans réglage\n- Rien ne change sur les autres appareils",
- "size": 42518884,
- "sha256": "175c742d56a5779ec337560724e7f8a81815cd79735b56075678b0842e9a0027",
+ "versionCode": 99,
+ "versionName": "2.4.8",
+ "notes": "- « Retournée » : vidéo envoyée directement à l'écran, comme VLC\n- Image nette et à l'endroit sur les box concernées (Bbox)\n- Rien ne change avec « Normale »",
+ "size": 42518597,
+ "sha256": "58094f2c5be74b26d48ebfb7261c4c74c9efe7a5a1361387d40ee9d8e4e89250",
  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk"
 }

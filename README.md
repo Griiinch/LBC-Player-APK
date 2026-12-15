@@ -4,7 +4,7 @@ Application IPTV pour **Android TV, Google TV, box Android, téléphones et tabl
 
 ## ⬇️ Télécharger
 
-**[Télécharger LBC Player 2.4.7 (APK)](https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk)**
+**[Télécharger LBC Player 2.4.8 (APK)](https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk)**
 
 Lien direct (le téléchargement démarre tout de suite, toujours la dernière version) :
 
@@ -25,11 +25,16 @@ Depuis la 2.3 ou avant, installez la 2.4 une fois avec le lien ci-dessus.
 
 ## Vérifier le fichier
 
-- Version : 2.4.7 (code 98)
-- SHA-256 de l'APK : `175c742d56a5779ec337560724e7f8a81815cd79735b56075678b0842e9a0027`
+- Version : 2.4.8 (code 99)
+- SHA-256 de l'APK : `58094f2c5be74b26d48ebfb7261c4c74c9efe7a5a1361387d40ee9d8e4e89250`
 - Certificat de signature (SHA-256) : `17421264620104d968d6430f2af6d49748f688261467770edfe0aa4f62e865ee`
 
 ## Historique des versions
+
+### Nouveautés 2.4.8 — « Retournée » passe par l'affichage direct
+
+- Avec « Retournée », la vidéo est envoyée directement à l'écran, comme dans VLC : nette et à l'endroit sur les box concernées (Bbox).
+- La reconnaissance de la Bbox par son nom (2.4.7) est retirée.
 
 ### Nouveautés 2.4.7 — Lecteur net et à l'endroit sur Bbox
 
