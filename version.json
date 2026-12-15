@@ -1,8 +1,8 @@
 {
- "versionCode": 96,
- "versionName": "2.4.5",
- "notes": "- Lecteur, Format d'image : option « Retourner l'image »\n- Pour les box qui affichent la vidéo à l'envers (Bbox)\n- Réglage gardé sur l'appareil",
- "size": 42518516,
- "sha256": "af558002feaf29d6ba1dbc8033883ce30b9e3d5dfb26c7fa40756dceba7ab6aa",
+ "versionCode": 97,
+ "versionName": "2.4.6",
+ "notes": "- Correction de « Retourner l'image » : plus d'effet miroir\n- L'image et les écritures reviennent à l'endroit sur Bbox",
+ "size": 42518509,
+ "sha256": "247c60fafc69c4677039acd5e417ea0e1c34983e618d450b3be69d050c91157f",
  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk"
 }
