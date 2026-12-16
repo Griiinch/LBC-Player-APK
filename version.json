@@ -1,8 +1,8 @@
 {
- "versionCode": 100,
- "versionName": "2.4.9",
- "notes": "- Plus de boutons retour à l'écran : la touche Retour suffit\n- Menu TV : la catégorie par défaut ou épinglée reste sélectionnée\n- Le focus arrive directement sur les chaînes\n- Code allégé et plus de tests",
- "size": 42517755,
- "sha256": "b0cdf0d94a023dd83c554d4bd865f0efe5e0204c2a7a96637c6e6c0e8f4853d2",
+ "versionCode": 101,
+ "versionName": "2.5",
+ "notes": "- Fiche série : ouverture sur la saison et l'épisode en cours\n- La page remonte pour voir les épisodes en entier\n- Check vert sur les épisodes déjà vus\n- Nouveau bouton ⏭ Épisode suivant dans le lecteur",
+ "size": 42519347,
+ "sha256": "ea3b0b100ec8a37f62c10e3019bde21103c0daf1db4e3575371357b243cf3552",
  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk"
 }

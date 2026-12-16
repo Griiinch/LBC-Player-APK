@@ -4,7 +4,7 @@ Application IPTV pour **Android TV, Google TV, box Android, téléphones et tabl
 
 ## ⬇️ Télécharger
 
-**[Télécharger LBC Player 2.4.9 (APK)](https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk)**
+**[Télécharger LBC Player 2.5 (APK)](https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk)**
 
 Lien direct (le téléchargement démarre tout de suite, toujours la dernière version) :
 
@@ -25,11 +25,16 @@ Depuis la 2.3 ou avant, installez la 2.4 une fois avec le lien ci-dessus.
 
 ## Vérifier le fichier
 
-- Version : 2.4.9 (code 100)
-- SHA-256 de l'APK : `b0cdf0d94a023dd83c554d4bd865f0efe5e0204c2a7a96637c6e6c0e8f4853d2`
+- Version : 2.5 (code 101)
+- SHA-256 de l'APK : `ea3b0b100ec8a37f62c10e3019bde21103c0daf1db4e3575371357b243cf3552`
 - Certificat de signature (SHA-256) : `17421264620104d968d6430f2af6d49748f688261467770edfe0aa4f62e865ee`
 
 ## Historique des versions
+
+### Nouveautés 2.5 — Fiche série sur l'épisode en cours, épisodes vus, bouton Épisode suivant
+- La fiche série s'ouvre sur la saison en cours, la sélection va sur l'épisode à reprendre (marqué « En cours » avec sa barre) et la page remonte pour voir les épisodes en entier.
+- Check vert sur les épisodes vus : jusqu'au bout, arrivé au générique, ou laissé pour l'épisode suivant.
+- Lecteur : nouveau bouton rond ⏭ « Épisode suivant » à côté de +15 s.
 
 ### Nouveautés 2.4.9 — Plus de boutons retour, menu TV sur la catégorie épinglée
 - Tous les boutons retour à l'écran sont retirés : la touche Retour de la télécommande suffit.
