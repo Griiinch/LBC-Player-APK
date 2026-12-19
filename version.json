@@ -1,8 +1,8 @@
 {
- "versionCode": 101,
- "versionName": "2.5",
- "notes": "- Fiche série : ouverture sur la saison et l'épisode en cours\n- La page remonte pour voir les épisodes en entier\n- Check vert sur les épisodes déjà vus\n- Nouveau bouton ⏭ Épisode suivant dans le lecteur",
- "size": 42519347,
- "sha256": "ea3b0b100ec8a37f62c10e3019bde21103c0daf1db4e3575371357b243cf3552",
- "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk"
+  "versionCode": 102,
+  "versionName": "2.6",
+  "notes": "- Fiche acteur : photo, biographie et ses films/séries de la playlist\n- Ouverte depuis la Distribution ou en cherchant l'acteur dans Recherche\n- Lecteur : voile sombre derrière la rangée Épisodes\n- Optimisations et tests renforcés",
+  "size": 42525478,
+  "sha256": "67a546605ce9517427ac716d5faaa4e76cafcc206a3ff939e432d913b4a05419",
+  "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk"
 }

@@ -4,7 +4,7 @@ Application IPTV pour **Android TV, Google TV, box Android, téléphones et tabl
 
 ## ⬇️ Télécharger
 
-**[Télécharger LBC Player 2.5 (APK)](https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk)**
+**[Télécharger LBC Player 2.6 (APK)](https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk)**
 
 Lien direct (le téléchargement démarre tout de suite, toujours la dernière version) :
 
@@ -25,11 +25,17 @@ Depuis la 2.3 ou avant, installez la 2.4 une fois avec le lien ci-dessus.
 
 ## Vérifier le fichier
 
-- Version : 2.5 (code 101)
-- SHA-256 de l'APK : `ea3b0b100ec8a37f62c10e3019bde21103c0daf1db4e3575371357b243cf3552`
+- Version : 2.6 (code 102)
+- SHA-256 de l'APK : `67a546605ce9517427ac716d5faaa4e76cafcc206a3ff939e432d913b4a05419`
 - Certificat de signature (SHA-256) : `17421264620104d968d6430f2af6d49748f688261467770edfe0aa4f62e865ee`
 
 ## Historique des versions
+
+### Nouveautés 2.6 — Fiche acteur, voile derrière les épisodes
+
+- Un clic sur un acteur de la Distribution ouvre sa fiche style Apple : photo, métier, biographie (Wikipédia) et ses films et séries présents dans la playlist.
+- En cherchant un acteur dans Recherche, sa carte « Voir la fiche » arrive en premier.
+- Lecteur : voile sombre en fondu derrière la rangée Épisodes.
 
 ### Nouveautés 2.5 — Fiche série sur l'épisode en cours, épisodes vus, bouton Épisode suivant
 - La fiche série s'ouvre sur la saison en cours, la sélection va sur l'épisode à reprendre (marqué « En cours » avec sa barre) et la page remonte pour voir les épisodes en entier.
