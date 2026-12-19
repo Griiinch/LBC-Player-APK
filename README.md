@@ -4,7 +4,7 @@ Application IPTV pour **Android TV, Google TV, box Android, téléphones et tabl
 
 ## ⬇️ Télécharger
 
-**[Télécharger LBC Player 2.6 (APK)](https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk)**
+**[Télécharger LBC Player 2.6.1 (APK)](https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk)**
 
 Lien direct (le téléchargement démarre tout de suite, toujours la dernière version) :
 
@@ -25,11 +25,16 @@ Depuis la 2.3 ou avant, installez la 2.4 une fois avec le lien ci-dessus.
 
 ## Vérifier le fichier
 
-- Version : 2.6 (code 102)
-- SHA-256 de l'APK : `67a546605ce9517427ac716d5faaa4e76cafcc206a3ff939e432d913b4a05419`
+- Version : 2.6.1 (code 103)
+- SHA-256 de l'APK : `07237989f336327e17fac85f0672d6aa229291e376f2287745a67d2542382c68`
 - Certificat de signature (SHA-256) : `17421264620104d968d6430f2af6d49748f688261467770edfe0aa4f62e865ee`
 
 ## Historique des versions
+
+### Nouveautés 2.6.1 — Univers Marvel en 6 rangées
+
+- Films du MCU dans l'ordre chronologique et par date de sortie.
+- Rangées Saga de l'Infini, Saga du Multivers, X-Men et Séries.
 
 ### Nouveautés 2.6 — Fiche acteur, voile derrière les épisodes
 

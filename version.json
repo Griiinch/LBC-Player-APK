@@ -1,8 +1,8 @@
 {
-  "versionCode": 102,
-  "versionName": "2.6",
-  "notes": "- Fiche acteur : photo, biographie et ses films/séries de la playlist\n- Ouverte depuis la Distribution ou en cherchant l'acteur dans Recherche\n- Lecteur : voile sombre derrière la rangée Épisodes\n- Optimisations et tests renforcés",
-  "size": 42525478,
-  "sha256": "67a546605ce9517427ac716d5faaa4e76cafcc206a3ff939e432d913b4a05419",
+  "versionCode": 103,
+  "versionName": "2.6.1",
+  "notes": "- Marvel : films dans l'ordre chronologique et par date de sortie\n- Rangées Saga de l'Infini et Saga du Multivers\n- Rangée X-Men (13 films Fox) et rangée Séries\n- Un film présent dans plusieurs rangées n'est compté qu'une fois",
+  "size": 42526978,
+  "sha256": "07237989f336327e17fac85f0672d6aa229291e376f2287745a67d2542382c68",
   "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk"
 }
