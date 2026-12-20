@@ -1,8 +1,8 @@
 {
-  "versionCode": 109,
-  "versionName": "2.6.7",
-  "notes": "- Reprendre la lecture : infos plus claires (année, genres, durée, progression)\n- Séries : nom et épisode bien séparés\n- Bande-annonce muette tant qu'elle est cachée\n- Les infos s'effacent pendant la bande-annonce",
-  "size": 42595985,
-  "sha256": "228107df5c98296550875ebd06f0ef9970d1af5d41adea28454271aa1026b1fd",
+  "versionCode": 110,
+  "versionName": "2.6.8",
+  "notes": "- Numéros de chaînes à 3 ou 4 chiffres bien alignés\n- Le nom de la chaîne ne chevauche plus le numéro",
+  "size": 42596103,
+  "sha256": "c61d208eb8d9100cc901dc2159a8afeda74e98db5a742fe1efb4302e71d770b8",
   "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk"
 }
