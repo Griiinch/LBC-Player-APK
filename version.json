@@ -1,8 +1,8 @@
 {
-  "versionCode": 107,
-  "versionName": "2.6.5",
-  "notes": "- Mises à jour cherchées à chaque lancement de l'appli\n- Puis toutes les 3 h si l'appli reste ouverte\n- Rechercher une mise à jour redemande directement à GitHub",
-  "size": 42595085,
-  "sha256": "ffd19554537e221fc027b501fe1939a34c54c1a2ad5c211a26f75cf2becebaef",
+  "versionCode": 108,
+  "versionName": "2.6.6",
+  "notes": "- Mise à jour de test : vérifie que l'appli trouve seule les nouvelles versions\n- Aucun autre changement",
+  "size": 42595081,
+  "sha256": "92532a08d542f52d602e88b346ca7f5dbeb83139127ea95ddbcd5afe56e315f8",
   "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk"
 }
