@@ -1,8 +1,8 @@
 {
-  "versionCode": 103,
-  "versionName": "2.6.1",
-  "notes": "- Marvel : films dans l'ordre chronologique et par date de sortie\n- Rangées Saga de l'Infini et Saga du Multivers\n- Rangée X-Men (13 films Fox) et rangée Séries\n- Un film présent dans plusieurs rangées n'est compté qu'une fois",
-  "size": 42526978,
-  "sha256": "07237989f336327e17fac85f0672d6aa229291e376f2287745a67d2542382c68",
+  "versionCode": 104,
+  "versionName": "2.6.2",
+  "notes": "- Accueil : la suggestion en grande carte\n- Films et Séries épurés : Ma liste, Nouveautés, Top 10\n- Recherche et Actualiser en haut à gauche, dictée style Apple\n- Mise à jour avant l'actualisation, appli plus fluide",
+  "size": 42530494,
+  "sha256": "d46b905b4be18bca946c7b7dd71d5dec15a8a10b68c8f8ea83e5e3bb9c8a3b0b",
   "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk"
 }

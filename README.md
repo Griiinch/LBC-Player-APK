@@ -4,7 +4,7 @@ Application IPTV pour **Android TV, Google TV, box Android, téléphones et tabl
 
 ## ⬇️ Télécharger
 
-**[Télécharger LBC Player 2.6.1 (APK)](https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk)**
+**[Télécharger LBC Player 2.6.2 (APK)](https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk)**
 
 Lien direct (le téléchargement démarre tout de suite, toujours la dernière version) :
 
@@ -25,11 +25,20 @@ Depuis la 2.3 ou avant, installez la 2.4 une fois avec le lien ci-dessus.
 
 ## Vérifier le fichier
 
-- Version : 2.6.1 (code 103)
-- SHA-256 de l'APK : `07237989f336327e17fac85f0672d6aa229291e376f2287745a67d2542382c68`
+- Version : 2.6.2 (code 104)
+- SHA-256 de l'APK : `d46b905b4be18bca946c7b7dd71d5dec15a8a10b68c8f8ea83e5e3bb9c8a3b0b`
 - Certificat de signature (SHA-256) : `17421264620104d968d6430f2af6d49748f688261467770edfe0aa4f62e865ee`
 
 ## Historique des versions
+
+### Nouveautés 2.6.2 — Grande carte à l'accueil, barre du haut et recherche revues
+
+- Accueil : la suggestion devient une grande carte arrondie.
+- Films et Séries : plus de suggestion ni de « Reprendre la lecture » ; ordre Ma liste, Nouveautés, Top 10, genres.
+- Rechercher et Actualiser en haut à gauche, logo du profil seul à droite (5 % plus grand).
+- Recherche : touches ' : ( ) sur le clavier 123, passage direct Effacer ↔ début du clavier, dictée en verre style Apple.
+- Actualiser : si une mise à jour existe, elle passe d'abord, puis la playlist s'actualise.
+- Menu « Logo du profil » fluide et dessin de l'interface optimisé.
 
 ### Nouveautés 2.6.1 — Univers Marvel en 6 rangées
 
