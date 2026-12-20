@@ -1,8 +1,8 @@
 {
-  "versionCode": 108,
-  "versionName": "2.6.6",
-  "notes": "- Mise à jour de test : vérifie que l'appli trouve seule les nouvelles versions\n- Aucun autre changement",
-  "size": 42595081,
-  "sha256": "92532a08d542f52d602e88b346ca7f5dbeb83139127ea95ddbcd5afe56e315f8",
+  "versionCode": 109,
+  "versionName": "2.6.7",
+  "notes": "- Reprendre la lecture : infos plus claires (année, genres, durée, progression)\n- Séries : nom et épisode bien séparés\n- Bande-annonce muette tant qu'elle est cachée\n- Les infos s'effacent pendant la bande-annonce",
+  "size": 42595985,
+  "sha256": "228107df5c98296550875ebd06f0ef9970d1af5d41adea28454271aa1026b1fd",
   "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk"
 }
