@@ -1,8 +1,8 @@
 {
-  "versionCode": 105,
-  "versionName": "2.6.3",
-  "notes": "- Fond en dégradé de la couleur choisie\n- Reprendre la lecture : la photo du film en plein écran\n- Bande-annonce automatique après 5 s sur une carte\n- Aucune requête en plus pendant la navigation",
-  "size": 42593070,
-  "sha256": "3edac6cb36b88bd1e224ef4408006667bc62fa6f29b634f8071378b2c4647038",
+  "versionCode": 106,
+  "versionName": "2.6.4",
+  "notes": "- Suggestion 10 % plus haute, fond aux couleurs du film\n- Sans reprise : la page change en descendant\n- Aperçu Reprendre la lecture avec l'image du film\n- Bande-annonce sans le titre YouTube au début",
+  "size": 42594940,
+  "sha256": "afd3f075c456851393b6281f378d3a863325c809ba186b716a308a56ea087181",
   "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk"
 }
