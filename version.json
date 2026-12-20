@@ -1,8 +1,8 @@
 {
-  "versionCode": 104,
-  "versionName": "2.6.2",
-  "notes": "- Accueil : la suggestion en grande carte\n- Films et Séries épurés : Ma liste, Nouveautés, Top 10\n- Recherche et Actualiser en haut à gauche, dictée style Apple\n- Mise à jour avant l'actualisation, appli plus fluide",
-  "size": 42530494,
-  "sha256": "d46b905b4be18bca946c7b7dd71d5dec15a8a10b68c8f8ea83e5e3bb9c8a3b0b",
+  "versionCode": 105,
+  "versionName": "2.6.3",
+  "notes": "- Fond en dégradé de la couleur choisie\n- Reprendre la lecture : la photo du film en plein écran\n- Bande-annonce automatique après 5 s sur une carte\n- Aucune requête en plus pendant la navigation",
+  "size": 42593070,
+  "sha256": "3edac6cb36b88bd1e224ef4408006667bc62fa6f29b634f8071378b2c4647038",
   "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk"
 }

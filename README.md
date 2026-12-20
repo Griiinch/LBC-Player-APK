@@ -4,7 +4,7 @@ Application IPTV pour **Android TV, Google TV, box Android, téléphones et tabl
 
 ## ⬇️ Télécharger
 
-**[Télécharger LBC Player 2.6.2 (APK)](https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk)**
+**[Télécharger LBC Player 2.6.3 (APK)](https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk)**
 
 Lien direct (le téléchargement démarre tout de suite, toujours la dernière version) :
 
@@ -25,11 +25,17 @@ Depuis la 2.3 ou avant, installez la 2.4 une fois avec le lien ci-dessus.
 
 ## Vérifier le fichier
 
-- Version : 2.6.2 (code 104)
-- SHA-256 de l'APK : `d46b905b4be18bca946c7b7dd71d5dec15a8a10b68c8f8ea83e5e3bb9c8a3b0b`
+- Version : 2.6.3 (code 105)
+- SHA-256 de l'APK : `3edac6cb36b88bd1e224ef4408006667bc62fa6f29b634f8071378b2c4647038`
 - Certificat de signature (SHA-256) : `17421264620104d968d6430f2af6d49748f688261467770edfe0aa4f62e865ee`
 
 ## Historique des versions
+
+### Nouveautés 2.6.3 — Fond en couleur, grande photo et bande-annonce
+
+- Fond en dégradé de la couleur choisie dans « Couleur » (Accueil, Films, Séries).
+- Reprendre la lecture : sur une carte, la photo du film remplit l'écran avec titre, épisode et temps restant.
+- Bande-annonce lancée automatiquement après 5 s sur la même carte, arrêtée dès qu'on bouge.
 
 ### Nouveautés 2.6.2 — Grande carte à l'accueil, barre du haut et recherche revues
 
