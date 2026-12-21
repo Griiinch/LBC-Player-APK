@@ -1,8 +1,8 @@
 {
-  "versionCode": 113,
-  "versionName": "2.7.1",
-  "notes": "- Univers Disney : nouvelle rangée « Disney Channel Movie » tout en haut\n- 132 téléfilms Disney Channel par date de sortie (HSM, Camp Rock, Lemonade Mouth…)\n- Reconnaissance stricte des titres, aucune requête en plus",
-  "size": 42603766,
-  "sha256": "507a3c50b702f69c049aedb5b90f90896b64c176e39a48d48af887b305f70c10",
+  "versionCode": 114,
+  "versionName": "2.7.2",
+  "notes": "- Catégories : retour de fiche sur le même titre, même tri\n- Appui long Ma liste : la sélection ne repart plus au début",
+  "size": 42604123,
+  "sha256": "daf5fcd0f194158e9c262cd9616c692a2a0e9f5c15a0fc7207d82806c74e76e5",
   "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk"
 }
