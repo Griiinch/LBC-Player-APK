@@ -1,8 +1,8 @@
 {
-  "versionCode": 111,
-  "versionName": "2.6.9",
-  "notes": "- Avance rapide : une seule requête au serveur par série d'appuis\n- Fini l'erreur « connexions 1/1 » en avançant dans la vidéo\n- Reprise automatique au bon endroit si le serveur refuse",
-  "size": 42597174,
-  "sha256": "1f294606633243104be4d9bdd699687c46e668e313fdc1a5107394362725426d",
+  "versionCode": 112,
+  "versionName": "2.7.0",
+  "notes": "- Top 10 : films et séries récents (tendances TMDB avec ta clé)\n- Accueil : nouveautés au-dessus des Top 10, sans animation ni documentaires\n- Bande-annonce moins forte et sans voile de couleur\n- Fond Films/Séries plus doux, Star Wars mieux reconnus",
+  "size": 42599527,
+  "sha256": "8b61c907cda9a9a17822f2ab32b58a61bd1b0403dc5fd8fe66b2cd2fa9f33f24",
   "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk"
 }
