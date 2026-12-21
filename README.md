@@ -4,7 +4,7 @@ Application IPTV pour **Android TV, Google TV, box Android, téléphones et tabl
 
 ## ⬇️ Télécharger
 
-**[Télécharger LBC Player 2.6.8 (APK)](https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk)**
+**[Télécharger LBC Player 2.6.9 (APK)](https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk)**
 
 Lien direct (le téléchargement démarre tout de suite, toujours la dernière version) :
 
@@ -25,11 +25,16 @@ Depuis la 2.3 ou avant, installez la 2.4 une fois avec le lien ci-dessus.
 
 ## Vérifier le fichier
 
-- Version : 2.6.8 (code 110)
-- SHA-256 de l'APK : `c61d208eb8d9100cc901dc2159a8afeda74e98db5a742fe1efb4302e71d770b8`
+- Version : 2.6.9 (code 111)
+- SHA-256 de l'APK : `1f294606633243104be4d9bdd699687c46e668e313fdc1a5107394362725426d`
 - Certificat de signature (SHA-256) : `17421264620104d968d6430f2af6d49748f688261467770edfe0aa4f62e865ee`
 
 ## Historique des versions
+
+### Nouveautés 2.6.9 — Avance rapide sans erreur de connexion
+
+- Les appuis sur −15 / +15 et ⏪ ⏩ sont regroupés en une seule requête, espacée d'au moins 1,5 s de la précédente : plus d'erreur « connexions 1/1 ».
+- Si le serveur refuse quand même, la lecture reprend seule au bon endroit.
 
 ### Nouveautés 2.6.8 — Numéros de chaînes
 

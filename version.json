@@ -1,8 +1,8 @@
 {
-  "versionCode": 110,
-  "versionName": "2.6.8",
-  "notes": "- Numéros de chaînes à 3 ou 4 chiffres bien alignés\n- Le nom de la chaîne ne chevauche plus le numéro",
-  "size": 42596103,
-  "sha256": "c61d208eb8d9100cc901dc2159a8afeda74e98db5a742fe1efb4302e71d770b8",
+  "versionCode": 111,
+  "versionName": "2.6.9",
+  "notes": "- Avance rapide : une seule requête au serveur par série d'appuis\n- Fini l'erreur « connexions 1/1 » en avançant dans la vidéo\n- Reprise automatique au bon endroit si le serveur refuse",
+  "size": 42597174,
+  "sha256": "1f294606633243104be4d9bdd699687c46e668e313fdc1a5107394362725426d",
   "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk"
 }
