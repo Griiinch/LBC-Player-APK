@@ -4,7 +4,7 @@ Application IPTV pour **Android TV, Google TV, box Android, téléphones et tabl
 
 ## ⬇️ Télécharger
 
-**[Télécharger LBC Player 2.7.0 (APK)](https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk)**
+**[Télécharger LBC Player 2.7.1 (APK)](https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk)**
 
 Lien direct (le téléchargement démarre tout de suite, toujours la dernière version) :
 
@@ -25,11 +25,15 @@ Depuis la 2.3 ou avant, installez la 2.4 une fois avec le lien ci-dessus.
 
 ## Vérifier le fichier
 
-- Version : 2.7.0 (code 112)
-- SHA-256 de l'APK : `8b61c907cda9a9a17822f2ab32b58a61bd1b0403dc5fd8fe66b2cd2fa9f33f24`
+- Version : 2.7.1 (code 113)
+- SHA-256 de l'APK : `507a3c50b702f69c049aedb5b90f90896b64c176e39a48d48af887b305f70c10`
 - Certificat de signature (SHA-256) : `17421264620104d968d6430f2af6d49748f688261467770edfe0aa4f62e865ee`
 
 ## Historique des versions
+
+### Nouveautés 2.7.1 — Disney Channel Movie
+
+- Univers Disney : rangée « Disney Channel Movie » tout en haut, 132 téléfilms de 1997 à 2026 par date de sortie (High School Musical, Camp Rock, Lemonade Mouth, Descendants, Zombies…).
 
 ### Nouveautés 2.7.0 — Top 10, Accueil et Star Wars
 

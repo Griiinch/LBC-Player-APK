@@ -1,8 +1,8 @@
 {
-  "versionCode": 112,
-  "versionName": "2.7.0",
-  "notes": "- Top 10 : films et séries récents (tendances TMDB avec ta clé)\n- Accueil : nouveautés au-dessus des Top 10, sans animation ni documentaires\n- Bande-annonce moins forte et sans voile de couleur\n- Fond Films/Séries plus doux, Star Wars mieux reconnus",
-  "size": 42599527,
-  "sha256": "8b61c907cda9a9a17822f2ab32b58a61bd1b0403dc5fd8fe66b2cd2fa9f33f24",
+  "versionCode": 113,
+  "versionName": "2.7.1",
+  "notes": "- Univers Disney : nouvelle rangée « Disney Channel Movie » tout en haut\n- 132 téléfilms Disney Channel par date de sortie (HSM, Camp Rock, Lemonade Mouth…)\n- Reconnaissance stricte des titres, aucune requête en plus",
+  "size": 42603766,
+  "sha256": "507a3c50b702f69c049aedb5b90f90896b64c176e39a48d48af887b305f70c10",
   "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk"
 }
