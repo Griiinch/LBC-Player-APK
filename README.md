@@ -4,7 +4,7 @@ Application IPTV pour **Android TV, Google TV, box Android, téléphones et tabl
 
 ## ⬇️ Télécharger
 
-**[Télécharger LBC Player 2.7.4 (APK)](https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk)**
+**[Télécharger LBC Player 2.7.5 (APK)](https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk)**
 
 Lien direct (le téléchargement démarre tout de suite, toujours la dernière version) :
 
@@ -25,11 +25,18 @@ Depuis la 2.3 ou avant, installez la 2.4 une fois avec le lien ci-dessus.
 
 ## Vérifier le fichier
 
-- Version : 2.7.4 (code 116)
-- SHA-256 de l'APK : `5c1e3e6b0e7396eefc06355dde23eac61c8382c385ad80fd03751c4449d44a47`
+- Version : 2.7.5 (code 117)
+- SHA-256 de l'APK : `b43e6e0d2ac51fe150934aee1f6d12fbb09484836622d361a646abf4e4f9e315`
 - Certificat de signature (SHA-256) : `17421264620104d968d6430f2af6d49748f688261467770edfe0aa4f62e865ee`
 
 ## Historique des versions
+
+### Nouveautés 2.7.5 — Passer l'intro
+
+- Bouton « Passer l'intro » / « Passer le récap » pendant le générique des épisodes (touche OK), qui disparaît après 15 s.
+- Badges de séries : NOUVEL ÉPISODE, NOUVELLE SAISON (saison entière), NOUVEAUX ÉPISODES, NOUVEAU.
+- Rangées « Parce que tu as regardé… » sur l'accueil.
+- Journal des erreurs dans le profil, ménage automatique chaque semaine.
 
 ### Nouveautés 2.7.4 — Genres venus d'internet
 
