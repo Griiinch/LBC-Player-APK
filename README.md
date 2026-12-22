@@ -4,7 +4,7 @@ Application IPTV pour **Android TV, Google TV, box Android, téléphones et tabl
 
 ## ⬇️ Télécharger
 
-**[Télécharger LBC Player 2.7.2 (APK)](https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk)**
+**[Télécharger LBC Player 2.7.3 (APK)](https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk)**
 
 Lien direct (le téléchargement démarre tout de suite, toujours la dernière version) :
 
@@ -25,11 +25,15 @@ Depuis la 2.3 ou avant, installez la 2.4 une fois avec le lien ci-dessus.
 
 ## Vérifier le fichier
 
-- Version : 2.7.2 (code 114)
-- SHA-256 de l'APK : `daf5fcd0f194158e9c262cd9616c692a2a0e9f5c15a0fc7207d82806c74e76e5`
+- Version : 2.7.3 (code 115)
+- SHA-256 de l'APK : `ec2b22d70c6e05d603ee07fc1a5aaf065c169a2ced446a5d1894d8f2b127f12d`
 - Certificat de signature (SHA-256) : `17421264620104d968d6430f2af6d49748f688261467770edfe0aa4f62e865ee`
 
 ## Historique des versions
+
+### Nouveautés 2.7.3 — « Continuer à regarder » sans doublons
+
+- Google TV : un seul épisode par série ; le précédent disparaît quand on passe au suivant, et les doublons existants sont retirés au lancement.
 
 ### Nouveautés 2.7.2 — Position gardée dans les catégories
 

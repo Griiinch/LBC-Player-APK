@@ -1,8 +1,8 @@
 {
-  "versionCode": 114,
-  "versionName": "2.7.2",
-  "notes": "- Catégories : retour de fiche sur le même titre, même tri\n- Appui long Ma liste : la sélection ne repart plus au début",
-  "size": 42604123,
-  "sha256": "daf5fcd0f194158e9c262cd9616c692a2a0e9f5c15a0fc7207d82806c74e76e5",
+  "versionCode": 115,
+  "versionName": "2.7.3",
+  "notes": "- Google TV « Continuer à regarder » : un seul épisode par série\n- Les doublons déjà présents sont retirés au lancement",
+  "size": 42604454,
+  "sha256": "ec2b22d70c6e05d603ee07fc1a5aaf065c169a2ced446a5d1894d8f2b127f12d",
   "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk"
 }
