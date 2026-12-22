@@ -1,8 +1,8 @@
 {
-  "versionCode": 115,
-  "versionName": "2.7.3",
-  "notes": "- Google TV « Continuer à regarder » : un seul épisode par série\n- Les doublons déjà présents sont retirés au lancement",
-  "size": 42604454,
-  "sha256": "ec2b22d70c6e05d603ee07fc1a5aaf065c169a2ced446a5d1894d8f2b127f12d",
+  "versionCode": 116,
+  "versionName": "2.7.4",
+  "notes": "- Films et séries rangés par genre d'après Wikidata (Wikipédia)\n- Le genre le plus cité l'emporte ; sinon genre du fournisseur\n- Aucune requête vers le serveur IPTV, une seule fois par titre",
+  "size": 42608527,
+  "sha256": "5c1e3e6b0e7396eefc06355dde23eac61c8382c385ad80fd03751c4449d44a47",
   "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk"
 }
