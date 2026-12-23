@@ -1,8 +1,8 @@
 {
-  "versionCode": 117,
-  "versionName": "2.7.5",
-  "notes": "- Bouton « Passer l'intro » / « Passer le récap » sur les épisodes\n- Badges NOUVEL ÉPISODE et NOUVELLE SAISON plus justes\n- Rangées « Parce que tu as regardé… » sur l'accueil\n- Journal des erreurs dans le profil, ménage automatique",
-  "size": 42623329,
-  "sha256": "b43e6e0d2ac51fe150934aee1f6d12fbb09484836622d361a646abf4e4f9e315",
+  "versionCode": 118,
+  "versionName": "2.7.6",
+  "notes": "- Menu Films / Séries refait, style Apple en verre liquide\n- Raccourcis Tous, Ma liste, Nouveautés, Reprendre\n- Tris, époques, ★ 7+ et sous-genres\n- Bandeau « À la une » et sélection des cartes de l'accueil",
+  "size": 42629580,
+  "sha256": "13913931af0f93262cf7dcd1a7ee2b5708742e7b30c3be4b54b81a160e289c13",
   "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk"
 }
