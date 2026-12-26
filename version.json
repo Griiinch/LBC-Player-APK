@@ -1,8 +1,8 @@
 {
-  "versionCode": 122,
-  "versionName": "2.8.0",
-  "notes": "- Nouveau logo dans le menu des applications Android TV / Google TV",
-  "size": 42659222,
-  "sha256": "64a8bcb0ecb6ed6c33b30148065e1cb11493bb5ae717dc01affa9595f19dc3bd",
+  "versionCode": 123,
+  "versionName": "2.8.1",
+  "notes": "- Reprendre la lecture : la série et S · E seulement\n- Sans l'année de la série ni le titre de l'épisode\n- Sur l'accueil de l'application et l'accueil Android",
+  "size": 42659456,
+  "sha256": "b458a955cb424345c801ff66eda58710348e22cb136c95a54d8764412469606e",
   "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk"
 }
