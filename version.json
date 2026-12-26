@@ -1,8 +1,8 @@
 {
-  "versionCode": 119,
-  "versionName": "2.7.7",
-  "notes": "- Liste des genres : ne déborde plus du panneau\n- Fondu doux aux bords, genre sélectionné toujours visible",
-  "size": 42629365,
-  "sha256": "c4b1e1bbc6636ea19d5591ed7e6c5c8c3454ac58541663800d87b4f484148663",
+  "versionCode": 120,
+  "versionName": "2.7.8",
+  "notes": "- Nouveautés affichées sur l’accueil LBC Launcher 4.0\n- Une affiche choisie sur l’accueil ouvre sa fiche\n- Partage en lecture seule, sans identifiants",
+  "size": 42631644,
+  "sha256": "3e10e6ed139204fb7d45a979e1853908cabe337b66a57c20ca0181e5762c5b18",
   "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk"
 }
