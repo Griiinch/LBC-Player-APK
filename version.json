@@ -1,8 +1,8 @@
 {
-  "versionCode": 120,
-  "versionName": "2.7.8",
-  "notes": "- Nouveautés films et séries sur l'accueil de LBC Launcher 4.0\n- Une affiche choisie sur l'accueil ouvre sa fiche dans LBC Player\n- Partage en lecture seule, sans identifiants ni liens de flux",
-  "size": 42631639,
-  "sha256": "cf67a46a96961503dba89acca2fecd62de4edeba60eee8e29c9cc98b3bc70a5a",
+  "versionCode": 121,
+  "versionName": "2.7.9",
+  "notes": "- Images de « Reprendre la lecture » en haute qualité sur l'accueil\n- Grand visuel du film choisi en priorité\n- Les affiches gardent leur forme, sans bandes noires",
+  "size": 42632061,
+  "sha256": "f8b61ea602a8c6226667f289ff9e6d08a68341a98c78566816032c212c0350c9",
   "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk"
 }
