@@ -26,7 +26,7 @@ Depuis la 2.3 ou avant, installez la 2.4 une fois avec le lien ci-dessus.
 ## Vérifier le fichier
 
 - Version : 2.7.8 (code 120)
-- SHA-256 de l'APK : `3e10e6ed139204fb7d45a979e1853908cabe337b66a57c20ca0181e5762c5b18`
+- SHA-256 de l'APK : `cf67a46a96961503dba89acca2fecd62de4edeba60eee8e29c9cc98b3bc70a5a`
 - Certificat de signature (SHA-256) : `17421264620104d968d6430f2af6d49748f688261467770edfe0aa4f62e865ee`
 
 ## Historique des versions
