@@ -1,8 +1,8 @@
 {
-  "versionCode": 121,
-  "versionName": "2.7.9",
-  "notes": "- Images de « Reprendre la lecture » en haute qualité sur l'accueil\n- Grand visuel du film choisi en priorité\n- Les affiches gardent leur forme, sans bandes noires",
-  "size": 42632061,
-  "sha256": "f8b61ea602a8c6226667f289ff9e6d08a68341a98c78566816032c212c0350c9",
+  "versionCode": 122,
+  "versionName": "2.8.0",
+  "notes": "- Nouveau logo dans le menu des applications Android TV / Google TV",
+  "size": 42659222,
+  "sha256": "64a8bcb0ecb6ed6c33b30148065e1cb11493bb5ae717dc01affa9595f19dc3bd",
   "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk"
 }
