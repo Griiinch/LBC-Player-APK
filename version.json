@@ -1,8 +1,8 @@
 {
-  "versionCode": 124,
-  "versionName": "2.8.2",
-  "notes": "- Les mêmes avatars que LBC Launcher : 9 LBCMoji et 20 emoji 3D\n- Menu « Logo du profil » rangé par catégories\n- Les anciens avatars sont supprimés : choisis le tien dans le profil\n- Le mode Enfants ne change pas",
-  "size": 43131897,
-  "sha256": "9d35c5b200d601a98e71f19356c336155d48fe2c2611df68ca16e09060a575f4",
+  "versionCode": 125,
+  "versionName": "2.8.3",
+  "notes": "- 5 min avant la fin : sélection directe sur « Épisode suivant »\n- « Épisode suivant » arrive au début du générique de fin\n- Générique trouvé par chapitres, bases en ligne ou appris sur la série",
+  "size": 43133291,
+  "sha256": "bac73a8e5769a3e3a2f9741c3255cdfc24342a173e735af4f58d353f69eaa34f",
   "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk"
 }
