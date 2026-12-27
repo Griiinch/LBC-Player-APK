@@ -1,8 +1,8 @@
 {
-  "versionCode": 123,
-  "versionName": "2.8.1",
-  "notes": "- Reprendre la lecture : la série et S · E seulement\n- Sans l'année de la série ni le titre de l'épisode\n- Sur l'accueil de l'application et l'accueil Android",
-  "size": 42659456,
-  "sha256": "b458a955cb424345c801ff66eda58710348e22cb136c95a54d8764412469606e",
+  "versionCode": 124,
+  "versionName": "2.8.2",
+  "notes": "- Les mêmes avatars que LBC Launcher : 9 LBCMoji et 20 emoji 3D\n- Menu « Logo du profil » rangé par catégories\n- Les anciens avatars sont supprimés : choisis le tien dans le profil\n- Le mode Enfants ne change pas",
+  "size": 43131897,
+  "sha256": "9d35c5b200d601a98e71f19356c336155d48fe2c2611df68ca16e09060a575f4",
   "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk"
 }

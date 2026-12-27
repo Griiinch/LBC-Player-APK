@@ -4,7 +4,7 @@ Application IPTV pour **Android TV, Google TV, box Android, téléphones et tabl
 
 ## ⬇️ Télécharger
 
-**[Télécharger LBC Player 2.8.1 (APK)](https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk)**
+**[Télécharger LBC Player 2.8.2 (APK)](https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk)**
 
 Lien direct (le téléchargement démarre tout de suite, toujours la dernière version) :
 
@@ -25,11 +25,17 @@ Depuis la 2.3 ou avant, installez la 2.4 une fois avec le lien ci-dessus.
 
 ## Vérifier le fichier
 
-- Version : 2.8.1 (code 123)
-- SHA-256 de l'APK : `b458a955cb424345c801ff66eda58710348e22cb136c95a54d8764412469606e`
+- Version : 2.8.2 (code 124)
+- SHA-256 de l'APK : `9d35c5b200d601a98e71f19356c336155d48fe2c2611df68ca16e09060a575f4`
 - Certificat de signature (SHA-256) : `17421264620104d968d6430f2af6d49748f688261467770edfe0aa4f62e865ee`
 
 ## Historique des versions
+
+### Nouveautés 2.8.2 — Les mêmes avatars que LBC Launcher
+
+- « Logo du profil » : photo par défaut, neuf LBCMoji et vingt emoji 3D, rangés par catégories
+- Les 48 anciens avatars sont supprimés ; chacun repart sur la photo par défaut
+- Le mode Enfants garde ses 18 personnages
 
 ### Nouveautés 2.8.1 — Reprendre la lecture plus épuré
 
