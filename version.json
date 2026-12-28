@@ -1,8 +1,8 @@
 {
-  "versionCode": 125,
-  "versionName": "2.8.3",
-  "notes": "- 5 min avant la fin : sélection directe sur « Épisode suivant »\n- « Épisode suivant » arrive au début du générique de fin\n- Générique trouvé par chapitres, bases en ligne ou appris sur la série",
-  "size": 43133291,
-  "sha256": "bac73a8e5769a3e3a2f9741c3255cdfc24342a173e735af4f58d353f69eaa34f",
+  "versionCode": 126,
+  "versionName": "2.9.0",
+  "notes": "- « Mets Lupin », « Mets TF1 » : LBC Assistant lance directement\n- « Je regarde quoi ce soir ? » : des idées prises dans ta playlist\n- « Pause », « Avance de 5 minutes », « Reprends du début »\n- À utiliser avec LBC Launcher 5.3.0",
+  "size": 43142766,
+  "sha256": "3d69af511cf30a851261c91a364b5a6c690e2b40e89d9e9a6a704c0c156319ae",
   "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk"
 }
