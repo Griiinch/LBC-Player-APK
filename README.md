@@ -25,13 +25,19 @@ Depuis la 2.3 ou avant, installez la 2.4 une fois avec le lien ci-dessus.
 
 ## Vérifier le fichier
 
-- Version : 2.9.0 (code 125)
+- Version : 2.9.0 (code 126)
 - SHA-256 de l'APK : `bac73a8e5769a3e3a2f9741c3255cdfc24342a173e735af4f58d353f69eaa34f`
 - Certificat de signature (SHA-256) : `17421264620104d968d6430f2af6d49748f688261467770edfe0aa4f62e865ee`
 
 ## Historique des versions
 
-### Nouveautés 2.9.0 — « Épisode suivant » au bon moment
+### Nouveautés 2.9.0 — Commandé par LBC Assistant
+
+- « Mets Lupin » ou « Mets TF1 » lance directement le titre (avec LBC Launcher 5.3.0).
+- « Je regarde quoi ce soir ? » propose des idées prises dans ta playlist.
+- « Pause », « Avance de 5 minutes », « Reprends du début » agissent sur la lecture.
+
+### Nouveautés 2.8.3 — « Épisode suivant » au bon moment
 
 - Dans les 5 dernières minutes, les commandes du lecteur s'ouvrent sur « Épisode suivant »
 - L'écran « Épisode suivant » arrive au début du générique de fin (chapitres, TheIntroDB / IntroDB, ou appris sur la série)
