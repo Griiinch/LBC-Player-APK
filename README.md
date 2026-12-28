@@ -4,7 +4,7 @@ Application IPTV pour **Android TV, Google TV, box Android, téléphones et tabl
 
 ## ⬇️ Télécharger
 
-**[Télécharger LBC Player 2.9.0 (APK)](https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk)**
+**[Télécharger LBC Player 2.9.1 (APK)](https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk)**
 
 Lien direct (le téléchargement démarre tout de suite, toujours la dernière version) :
 
@@ -25,11 +25,16 @@ Depuis la 2.3 ou avant, installez la 2.4 une fois avec le lien ci-dessus.
 
 ## Vérifier le fichier
 
-- Version : 2.9.0 (code 126)
+- Version : 2.9.1 (code 127)
 - SHA-256 de l'APK : `bac73a8e5769a3e3a2f9741c3255cdfc24342a173e735af4f58d353f69eaa34f`
 - Certificat de signature (SHA-256) : `17421264620104d968d6430f2af6d49748f688261467770edfe0aa4f62e865ee`
 
 ## Historique des versions
+
+### Nouveautés 2.9.1 — Correction
+
+- « OK pour regarder » et « Mets Lupin » lancent bien le titre : LBC Launcher affichait « Ouverture impossible ».
+- Les questions à LBC Assistant ne font aucune demande au serveur de la playlist.
 
 ### Nouveautés 2.9.0 — Commandé par LBC Assistant
 
