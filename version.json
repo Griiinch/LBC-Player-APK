@@ -1,8 +1,8 @@
 {
-  "versionCode": 127,
-  "versionName": "2.9.1",
-  "notes": "- Correction : « OK pour regarder » et « Mets Lupin » lancent bien le titre\n- LBC Assistant ne fait aucune demande au serveur de ta playlist",
-  "size": 43142854,
-  "sha256": "8afce119a99b80ae8a34a0e5bbff12e4224394df66aeaa897dd1d447d6d300e5",
+  "versionCode": 128,
+  "versionName": "2.9.2",
+  "notes": "- « Passer l'intro » retiré du lecteur\n- « Épisode suivant » reste, au début du générique de fin\n- Moins de requêtes vers les bases en ligne",
+  "size": 43141107,
+  "sha256": "37b1bdd9ac4f79ef3ecaa5b875dca5e15389f5640831f472197f7758ed74e424",
   "apk": "https://raw.githubusercontent.com/Griiinch/LBC-Player-APK/main/LBC-Player.apk"
 }
